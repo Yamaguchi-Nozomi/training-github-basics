@@ -2,3 +2,4 @@
 GitHubハンズオン用リポジトリ
 Test
 Training-Yui
+testyamaguchi
